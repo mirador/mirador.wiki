@@ -12,3 +12,5 @@ miralib.dir=path-to-local-miralib-repo
 mui.dir=path-to-local-mui-repo
 certificate.signer='common-name-of-apple-developer-id'
 ```
+
+The latest version of the JDK needs to be installed, and if the build process is successful then you should get two zip packages inside dist, one for Mac and the other for Windows.

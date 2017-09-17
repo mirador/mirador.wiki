@@ -1,0 +1,1 @@
+An IntelliJ project is also provided for development and debugging. It is already configured with all the dependencies specified in the Maven POM file. 

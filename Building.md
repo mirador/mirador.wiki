@@ -1,16 +1,25 @@
-Mirador can be built using ant, and an ant build script is provided for this purpose. It is located inside the dist folder, and in order to build and package Windows and Mac OS X versions of the sofware, the following command can be run from the command line:
+# Creating Mirador's JAR
+
+Mirador can be built using Maven, and a POM file including all dependencies is provided for that purpose. You only need to run the following command from the root folder:
 
 ```
-ant dist
+mvn install assembly:assembly
 ```
 
-You also need to write a local.properties file inside dist, with some basic information for ant to resolve the dependencies and sign the software on OS X:
+This will generate a mirador.jar file inside the target folder. This jar contains the bytecode of the Mirador classes and all its dependencies, so it can be run by double clicking on it, or by calling:
 
 ```
-processing.dir=path-to-local-processing-repo
-miralib.dir=path-to-local-miralib-repo
-mui.dir=path-to-local-mui-repo
-certificate.signer='common-name-of-apple-developer-id'
+java -jar target/mirador.jar
 ```
 
-The latest version of the JDK needs to be installed, and if the build process is successful then you should get two zip packages inside dist, one for Mac and the other for Windows.
+# Building distribution packages
+
+The dist folder includes an ant build file to generate the native packages for macOS, Windows, and Linux. This build process can be launched by typing (after assembling the Mirador jar with Maven):
+
+```
+ant
+```
+
+inside the dist folder. The build process must be run on each platform separately, and will generate the corresponding packages. In the case of Windows, it will result in zip packages for 32 and 64 bits, as well as 32 and 64 bits installers. On Mac, it will generate a zip file containing a universal app bundle, and a flat installation package file. On Linux, it will output tar.gz files for 32 and 64 bits. In all cases, the packages include the JRE and are stand-alone.
+
+You need to make sure that the path to the JDK inside the json files in the config subfolder is valid. Also, in order to sign the app bundle and the package installer on Mac, you need to enter your common name of your Developer ID  Application and ID Installer certificates issued by Apple.

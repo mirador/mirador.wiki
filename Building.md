@@ -22,4 +22,9 @@ ant
 
 inside the dist folder. The build process must be run on each platform separately, and will generate the corresponding packages. In the case of Windows, it will result in zip packages for 32 and 64 bits, as well as 32 and 64 bits installers. On Mac, it will generate a zip file containing a universal app bundle, and a flat installation package file. On Linux, it will output tar.gz files for 32 and 64 bits. In all cases, the packages include the JRE and are stand-alone.
 
-You need to make sure that the path to the JDK inside the json files in the config subfolder is valid. Also, in order to sign the app bundle and the package installer on Mac, you need to enter your common name of your Developer ID  Application and ID Installer certificates issued by Apple.
+You need to make sure that the path to the JDK inside the json files in the config subfolder is valid. Also, in order to sign the app bundle and the package installer on Mac, you need to enter your common name of your Developer ID  Application and ID Installer certificates issued by Apple in a file called cert.properties inside dist/macos, like so:
+
+```
+certificate.application="Developer ID Application: Some Body (AB1CDE2FJK)"
+certificate.installer="Developer ID Installer: Some Body (AB1CDE2FJK)"
+```

@@ -1,1 +1,1 @@
-An IntelliJ project is also provided for development and debugging. It is already configured with all the dependencies specified in the Maven POM file. 
+An IntelliJ project is provided for development and debugging. It is already configured with all the dependencies specified in the Maven POM file. All you need to do is to execute the mirador.app.Mirador class to run Mirador from the IDE.

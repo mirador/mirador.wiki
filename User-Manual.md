@@ -151,8 +151,11 @@ A few other instances where keyboard input is supported are the following:
 * Cursor keys (LEFT, RIGHT, TOP, DOWN) to scroll through the variable browser.
 * SHIFT can be used to invert a closing operation: if SHIFT is pressed when closing a row or column, then all the other rows/columns with the exception of the selected one will be closed.
 * Pressing SHIFT while hovering the "Load Data" button will turn it into "Reload", which simply loads the current data into memory again, reseting any ranges and view changes.
+
 ![Reload data](https://github.com/mirador/mirador/blob/master/web/css/images/reload.png)
-* Pressing SHIFT while hovering the histograms or eikosograms will reveal sample counts instead of percentages:                    	
+
+* Pressing SHIFT while hovering the histograms or eikosograms will reveal sample counts instead of percentages:
+                    	
 ![Showing counts](https://github.com/mirador/mirador/blob/master/web/css/images/counts.png)
 
 ## 8. Scripting

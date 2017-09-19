@@ -30,11 +30,11 @@ However, this hierarchical arrangement of variables is optional, and loading a d
 
 Once the variable level is reached in the scroll list, all the plots comparing it with the rest of the variables in the dataset will be shown to the right of the variable browser:
 
-					<img src="css/images/plots.png"/>
+![Mirador's data plots](https://github.com/mirador/mirador/blob/master/web/css/images/plots.png)
 
 The user can scroll through the plots from left to right by dragging them. By default, all the variables in the dataset will be used as columns, but variables can be removed from the columns by clicking on the “column” checkbox that appears in the group, table or variable boxes when hovering with the mouse. Unchecking a variable will result in the removal of that variable from the column, but unchecking a whole table will remove all the variables inside that table from the columns:
 
-					<img src="css/images/column.png"/>
+![Removing columns](https://github.com/mirador/mirador/blob/master/web/css/images/column.png)
 
 ### 4.3 Searching variables
 

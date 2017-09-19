@@ -10,4 +10,4 @@ This wiki collects some documents relevant to Mirador development and use.
 
 ### Using Mirador
 
-An introductory [user manual](https://fathom.info/mirador/manual.html) is available at Mirador's home page. This wiki will include articles on specific topics.
+[[User manual|User-manual]]: Basic guide on using Mirador's interface to explore data

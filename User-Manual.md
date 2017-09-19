@@ -6,7 +6,7 @@ Mirador is a software tool aimed at the visual exploration of complex datasets, 
 
 The interface of Mirador consists of three main areas: the options panel on the left, the search and information bar on the top, and the variable browser occupying the rest of the screen. In the image below, the variable browser doesn't have a variable selected, so it shows default variable groups for the current dataset (in the database open in the figure, they are Demographics, Examination, Laboratory, and Questionnaire, Composites, and Weights):
 
-				<img src="css/images/main.png"/>
+![Mirador's main interface](https://github.com/mirador/mirador/blob/master/web/css/images/main.png)
 
 The options panel is the location from where the user can load a dataset, export selected data, upload findings, and grab a screen capture of the entire Mirador window in pdf format. The options panel also contains some additional parameters (P-value and available data %). The search bar lets the user lookup variables by name, which is useful in large datasets where manual browsing can be difficult. It also displays the number of selected data points under the current variable ranges.
 

@@ -20,7 +20,7 @@ Upon start up, Mirador will open a file selection window to allow the user to se
 
 The most important area of the Mirador UI is the variable browser. This browser arranges variables on a two dimensional grid, where the position (i, j) shows a plot representing the data for variables i and j only. In the previous image, the variable browser was in the closed state, showing only top-level groups of variables. Mirador is able to organize the variables hierarchically, by first defining groups that contain tables. Tables, in turn, contain a subset of related variables. Clicking on a group in the variable browser will display all the tables within that group, and clicking on a table will display all the variables within the table:
 
-					<img src="css/images/scroll.png"/>
+![Mirador's variable scroll](https://github.com/mirador/mirador/blob/master/web/css/images/scroll.png)
 
 The user can scroll up and down through the list of groups, tables and variables simply by dragging the mouse on the screen. Clicking on any open element group or table will advance the user forward.
 

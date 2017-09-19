@@ -10,4 +10,5 @@ This wiki collects some documents relevant to Mirador development and use.
 
 ### Using Mirador
 
-[[User manual|User-manual]]: Basic guide on using Mirador's interface to explore data
+[User manual](https://fathom.info/mirador/manual.html): Basic guide on using Mirador's interface to explore data
+[Data formats](https://fathom.info/mirador/data.html): Data formats supported by Mirador 

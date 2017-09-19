@@ -92,19 +92,19 @@ The sort operation can take up to several minutes if the dataset is very large, 
 
 Once the sorting is completed, the columns will be arranged from maximum to minimum scores. As a consequence, scrolling the columns to the right will show variables with progressively weaker associations. To return to the original ordering, one can click the variable name again.
 
-![Sorted variables](https://github.com/mirador/mirador/blob/master/web/css/images/sorted.png)		
+![Sorted variables](https://github.com/mirador/mirador/blob/master/web/css/images/sorted.png)	
 
 ### 4.7 Test of significance
 
 Mirador automatically performs a test of statistical independence for each plot that is visible to the user. If the null hypothesis (variables in the plot being independent) is rejected at the selected P-value threshold (set in the options panel), then a small green triangle will be displayed on the upper left corner of the plot:</p>
 
-					<img src="css/images/pvalue.png"/>
+![Significant association](https://github.com/mirador/mirador/blob/master/web/css/images/pvalue.png)
 
 ### 4.8 Missing values
 
 As mentioned at the beginning, Mirador applies pairwise deletion of records with missing values when generating each plot. Plots where too many records have been discarded in this way can be visually flagged by setting the desired threshold of available data using the options panel. Plots with less available data than the threshold will display a small magenta triangle on the upper right corner:
 
-					<img src="css/images/missing.png"/>
+![Missing value alert](https://github.com/mirador/mirador/blob/master/web/css/images/missing.png)
 
 ## 5. Plot types
 
@@ -112,33 +112,33 @@ Mirador displays the data for each pair of variables using three different plot 
 
 The scatter plot is the most straightforward representation of the data. For numerical, continuous variables, each circle simply stands for a single data instance. However, in the case of categorical variables, the position of the circles is randomized by wiggling them around the center locations, so they are not all drawn on top of each other.
 
-					<img src="css/images/scatter.png"/>
+![Scatter plot](https://github.com/mirador/mirador/blob/master/web/css/images/scatter.png)
 
 The histogram plot is a 2D representation of the joint probability distribution, where the histogram bins are computed using the <a href="http://toyoizumilab.brain.riken.jp/hideaki/res/histogram.html">optimal-bin size algorithm</a> proposed by <a href="http://toyoizumilab.brain.riken.jp/hideaki/res/pdf/shimazaki_neco07.pdf">Shimazaki and Shinomoto.</a>
 
-					<img src="css/images/histogram.png"/>
+![Histogram plot](https://github.com/mirador/mirador/blob/master/web/css/images/histogram.png)
 
 The eikosogram is a plot where the width of each horizontal bin reflects the proportion of that bin in the data, and the vertical heights are proportional to the conditional probabilities of the Y (row) variable given the X (column) variable. It is <a href="http://fathom.info/latest/6246">well suited</a> to depict associations between categorical variables:
 
-					<img src="css/images/eikosogram.png"/>
+![Eikosogram plot](https://github.com/mirador/mirador/blob/master/web/css/images/eikosogram.png)
 
 However, the eikosogram is not so convenient to represent a dependent numerical variable, because in this case there are typically many horizontal bands (as many as bin partitions along the Y axis), which make the plot difficult to read. Mirador uses a boxplot when Y is numerical (either integer or floating point), where the dark blue region includes the data between the 25 and 75-percentiles, and the top and bottom light blue boxes covers the 75-91 and 9-25 percentile ranges, respectively. As with the eikosograms, the width of each horizontal bin is proportional to its count:
 
-                    <img src="css/images/eikosonum.png"/>
+![Categorical Eikosogram](https://github.com/mirador/mirador/blob/master/web/css/images/eikosonum.png)
 
 The following figure shows the interpretation of the eikosogram plot in Mirador depending on the type of the vertical variable. In either case, statistical independence can be visually identified by a flat profile, since the conditional probabilities or the distributions summarized by the boxplots are independent of X:
 
-					<img src="css/images/eiko-overview.png"/>
+![Numerical Eikosogram](https://github.com/mirador/mirador/blob/master/web/css/images/eiko-overview.png)
 
 When the row and column correspond to the same variable, then the plot is a simple 1D histogram approximating the probability distribution of that variable, irrespective of the currently selected plot type:
 
-					<img src="css/images/hist1d.png"/>
+![Marginal histogram](https://github.com/mirador/mirador/blob/master/web/css/images/hist1d.png)
 
 ## 6. Profile view
 
 As mentioned previously, one can sort the columns according to their similarity score with a chosen row. Once the sorting is completed, a new view is available to help navigate, select, and export the results of the sorting. This view is a profile that represents each variable as a point where its height is proportional to the magnitude of the score. Only the variables that pass the test of statistical significance for their association with the row variable are used to construct the profile. When the users clicks on a variable in the profile, Mirador will open the corresponding plot in the variable browser. By dragging the handles in the bottom of the profile, one can define a range of selected variables. This range is used to save the corresponding data into a separate table file when pressing the export selection button.
 
-					<img src="css/images/profile.png"/>
+![Profile view](https://github.com/mirador/mirador/blob/master/web/css/images/profile.png)
 
 The exported profile data is saved as a stand-alone Mirador project, including not only the profile, but also the data for the selected variables and the current ranges. This data can be used for further statistical analysis outside of Mirador, as it is shown in this <a href="http://nbviewer.ipython.org/urls/github.com/mirador/mirador-docs/releases/download/statmod/mirador_statmod.ipynb">Machine Learning tutorial</a>.
 
@@ -151,12 +151,12 @@ A few other instances where keyboard input is supported are the following:
 * Cursor keys (LEFT, RIGHT, TOP, DOWN) to scroll through the variable browser.
 * SHIFT can be used to invert a closing operation: if SHIFT is pressed when closing a row or column, then all the other rows/columns with the exception of the selected one will be closed.
 * Pressing SHIFT while hovering the "Load Data" button will turn it into "Reload", which simply loads the current data into memory again, reseting any ranges and view changes.
-                    <img src="css/images/reload.gif"/>
-
-* Pressing SHIFT while hovering the histograms or eikosograms will reveal sample counts instead of percentages:                    	<img src="css/images/counts.gif"/></li>
+![Reload data](https://github.com/mirador/mirador/blob/master/web/css/images/reload.png)
+* Pressing SHIFT while hovering the histograms or eikosograms will reveal sample counts instead of percentages:                    	
+![Showing counts](https://github.com/mirador/mirador/blob/master/web/css/images/counts.png)
 
 ## 8. Scripting
 
-It is also possible to use the underlying functionality in Mirador (data loading, correlation calculation) from Python. <a href="https://github.com/mirador/miralib">Miralib</a> is the underlying module in Mirador that handles the data loading and statistics analysis, which be accessed from Python, as it is described in <a href="http://nbviewer.ipython.org/urls/github.com/mirador/mirador-docs/releases/download/network/network.ipynb">this tutorial</a>.<
+It is also possible to use the underlying functionality in Mirador (data loading, correlation calculation) from Python. <a href="https://github.com/mirador/miralib">Miralib</a> is the underlying module in Mirador that handles the data loading and statistics analysis, which be accessed from Python, as it is described in <a href="http://nbviewer.ipython.org/urls/github.com/mirador/mirador-docs/releases/download/network/network.ipynb">this tutorial</a>.
 
 The documentation of the Miralib API is not yet complete, but can be accessed <a href="./javadoc/index.html">here</a>.

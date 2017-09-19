@@ -40,7 +40,7 @@ The user can scroll through the plots from left to right by dragging them. By de
 
 The search box in the top bar allows search variables along the rows or the columns, as well as open covariates (more about covariates in section 4.5).
 
-					<img src="css/images/search.png"/>
+![Searching variables](https://github.com/mirador/mirador/blob/master/web/css/images/search.png)
 
 Variables in a dataset can have two names: a short, abbreviated name, and a long, descriptive name. For example: AGE and “Age at admission” could be the short and long names for a given variable. The search functionality will look for matches between the string typed in the box with the short or long names. The matching variable names will be displayed in a list that the user can select. This list can also be navigated with the UP and DOWN arrow keys, and the RETURN/ENTER to select.
 
@@ -49,26 +49,26 @@ After selecting an entry from the result list, Mirador will jump to either the c
 ### 4.4 Ranges
 
 If the user needs to look at a subset of data, for example a specific age range, or patients with cholesterol higher than a given threshold, or all males in the sample, range selections can be made in row, column, or covariate boxes. There are two types of range selectors, one for numerical variables, and the other for categorical variables. The numerical range selectors specify the minimum and maximum values defining the range:
-				
-					<img src="css/images/numrange.png"/>
+
+![Range of numerical variable](https://github.com/mirador/mirador/blob/master/web/css/images/numrange.png)
 
 The numerical ranges can be set by either dragging the handles on top:
 
-					<img src="css/images/numdrag.png"/>
+![Setting numerical range](https://github.com/mirador/mirador/blob/master/web/css/images/numdrag.png)
 
 or directly typing the values with the keyboard. To do so, simply click anywhere inside the range bar and use the TAB key to switch back and forth between the minimum and maximum values:
 
-					<img src="css/images/numtype.png"/>
+![Typing numerical range](https://github.com/mirador/mirador/blob/master/web/css/images/numtype.png)
 
-					<p>The range selectors for categorical variables will take the form of a scrollable list of checkboxes, where the status of each checkbox indicates whether or not the value is included in the range:</p>
+The range selectors for categorical variables will take the form of a scrollable list of checkboxes, where the status of each checkbox indicates whether or not the value is included in the range:
 
-					<img src="css/images/catrange.png"/>
+![Range of categorical variable](https://github.com/mirador/mirador/blob/master/web/css/images/catrange.png)
 
 Pressing the SHIFT key while clicking on a checkbox will result in inverting the current category selection. This behavior can be useful to quickly switch and compare between two categories, or one category can be compared to all the rest.
 
 The information bar at the top of the window will update the number of selected data points. A “Reset” button also appears next to the counts.
 
-					<img src="css/images/reset.png"/>
+![Reset ranges](https://github.com/mirador/mirador/blob/master/web/css/images/reset.png)
 
 Note that several ranges can be specified simultaneously. This results in Mirador using for visualization and calculation only the data points that fulfill all the range conditions at once.
 
@@ -76,7 +76,7 @@ Note that several ranges can be specified simultaneously. This results in Mirado
 
 Sometimes it is necessary to use specific variables to control the data by setting subpopulations. This can be done with the functionality described in the previous section, but that would require the user to locate the variable of interest every time and set the appropriate range. Setting variables as covariates will result in the appearance of a small box at the bottom of the screen. These covariate boxes are always visible, irrespective of the current selection in the browser.  The box allows for the quick setting of ranges and as a result plots update accordingly:
 
-					<img src="css/images/covariates.png"/>
+![Covariate boxes](https://github.com/mirador/mirador/blob/master/web/css/images/covariates.png)
 
 ### 4.6 Correlation sorting
 
@@ -84,15 +84,15 @@ By default, the columns are arranged following the same order as the rows, which
 
 Mirador incorporates a functionality that allows to re-order all the columns, by ranking by their correlation with the variable in a specific row. The correlation is measured by a <a href="http://fathom.info/latest/7028" target="_blank">similarity score</a> based on a Mutual Information estimate between each pair of variables, which ranges between 1 (when the variables are identical) to 0 (for completely unrelated variables). The sorting can be done by clicking on the name of the variable in its row box:
 
-					<img src="css/images/sort.png"/>
+![Selecting variable sorting](https://github.com/mirador/mirador/blob/master/web/css/images/sort.png)
 
 The sort operation can take up to several minutes if the dataset is very large, but it can be cancelled at anytime by simply clicking on the title again. The rest of the UI can still be used normally while the sorting calculation is carried out in the background.
 
-					<img src="css/images/sorting.png"/>
+![Performing variable sorting](https://github.com/mirador/mirador/blob/master/web/css/images/sorting.png)
 
 Once the sorting is completed, the columns will be arranged from maximum to minimum scores. As a consequence, scrolling the columns to the right will show variables with progressively weaker associations. To return to the original ordering, one can click the variable name again.
 
-					<img src="css/images/sorted.png"/>					
+![Sorted variables](https://github.com/mirador/mirador/blob/master/web/css/images/sorted.png)		
 
 ### 4.7 Test of significance
 

@@ -14,4 +14,4 @@ This wiki collects some documents relevant to Mirador development and use.
 
 [Data formats](https://fathom.info/mirador/data.html): Data formats supported by Mirador 
 
-[Advanced configuration|Advanced-configuration]: How to configure Mirador to increase available memory, etc.
+[[Advanced configuration|Advanced-configuration]]: How to configure Mirador to increase available memory, etc.

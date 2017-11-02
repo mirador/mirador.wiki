@@ -45,3 +45,16 @@ performance.plottime=500
 ```
 
 These parameters can also be set in the individual project by editing the corresponding .mira file. 
+
+## Setting plot appareance
+
+The size (width/height) of the plots in Mirador can be set in the preferences.cfg file using the width, height and color parameters:
+
+```
+...
+plot.width=200
+plot.height=200
+plot.color=#278DD2
+```
+
+You have to restart Mirador after making changes in these parameters.

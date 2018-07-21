@@ -1,6 +1,6 @@
 # Creating Mirador's JAR
 
-Mirador can be built using Maven, and a POM file including all dependencies is provided for that purpose. You only need to run the following command from the root folder:
+Mirador can be built using [Apache Maven](https://maven.apache.org/), and a POM file including all dependencies is provided for that purpose. You only need to run the following command from the root folder:
 
 ```
 mvn install assembly:assembly
